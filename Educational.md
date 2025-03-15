@@ -1,0 +1,1 @@
+We will use educational games and tests that will be designed to be fun and will help kids understand and improve on there weak points and we will also have the ability for it to create summary's based off there performance record that will be accessible by the ministry of education aswell as tutors and teachers to create a more well rounded educational expereience.
